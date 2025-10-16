@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background-color: #f7f7f7;
+}
+
+.navbar {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+}
+
+.banner {
+  margin: 20px 0;
+}
+
+.banner h2 {
+  color: #333;
+  transition: 0.3s;
+}
+
+.banner h2:hover {
+  color: #4CAF50;
+  text-shadow: 0 0 10px #4CAF50;
+}
+
+/* Photo Grid */
+.photos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.photo-container img {
+  width: 200px;       /* ছোট ছবি */
+  height: 150px;      /* প্রয়োজনমতো পরিবর্তন করো */
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.photo-container img:hover {
+  transform: scale(1.05);  /* হোভার করলে একটু বড় হবে */
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 10px 0;
+}
